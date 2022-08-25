@@ -1,0 +1,2 @@
+* We changed the tables in our designs to lists because they were easier for us to implement.
+* We moved the functionality of the addIngredient and removeIngredient html pages for adding a recipe into the addRecipe html page.
