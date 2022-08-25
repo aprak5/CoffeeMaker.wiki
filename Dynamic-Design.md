@@ -10,4 +10,4 @@ Our design starts off by getting the inventory. There is only one instance of th
 ***
 
 ### Sequence Diagram:
-![](https://github.ncsu.edu/aprak5/CSC326_Spring2022OBPT/blob/main/images/SequenceDiagram.png?raw=true)
+![](https://github.com/aprak5/CSC326_Spring2022OBPT/blob/main/images/SequenceDiagram.png?raw=true)
