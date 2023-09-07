@@ -1,1 +1,2 @@
-Welcome to the CSC326_Spring2022OBPT wiki! Note: This is a copy of the codebase for majority of the original project from my CSC326 class, and the original copy can be provided upon request. This codebase is missing critical pieces of architecture to effectively run the application, and an effective run can be provided upon request. Collaborators: Dr. Sarah Heckman (instructor), Lydia Pearson, Leah Whaley.
+This repository a copy of the codebase for majority of the original project from my CSC326 class. This codebase is missing some pieces of architecture to effectively run the application, so please refer to the demo below to illustrate an effective run. Collaborators: Dr. Sarah Heckman (instructor), Lydia Pearson, Leah Whaley.
+
