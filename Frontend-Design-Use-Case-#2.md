@@ -35,7 +35,7 @@
 ***
 
 # Wireframe
-![](https://github.com/aprak5/CSC326_Spring2022OBPT/blob/main/images/Wireframe_UC2.png?raw=true)
+![](https://github.com/aprak5/CoffeeMaker/blob/main/images/Wireframe_UC2.png?raw=true)
 ***
 
 # Design Explanation
