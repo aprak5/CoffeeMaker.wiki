@@ -1,4 +1,6 @@
 <h1> Endpoint Design </h1>
+<h2> Recipe Endpoints </h2>
+<br/>
 <h2> PUT: </h2>
 <p> Function: editRecipe(Recipe recipe)</p>
 
@@ -76,6 +78,9 @@ If we call our endpoint instead as DELETE /recipe/nope we would expect to get a
 404/Not Found and no recipe JSON data. </p>
 
 <hr/>
+
+<h2> Ingredient Endpoints </h2>
+<br/>
 <h2> PUT: </h2>
 <p> Function: updateInventory(Ingredient ingredient, int amount)</p>
 
