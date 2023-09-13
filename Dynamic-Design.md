@@ -11,7 +11,7 @@ The design starts off by getting the inventory. There are many instances of the 
 ***
 
 ### Sequence Diagram:
-![](https://github.ncsu.edu/engr-csc326-spring2022/csc326-OBPI-214-19/blob/main/images/M2_Individual_Dynamic.png?raw=true)
+![](https://github.com/aprak5/CoffeeMaker/blob/main/images/M2_Individual_Dynamic.png?raw=true)
 
 ## UC7
 ### Scenario Description: 
