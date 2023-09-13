@@ -49,7 +49,7 @@
 ***
 
 # Wireframe
-![](https://github.ncsu.edu/engr-csc326-spring2022/csc326-OBPI-214-19/blob/main/images/Wireframe_UC4.jpg?raw=true)
+![](https://github.com/aprak5/CoffeeMaker/blob/main/images/Wireframe_UC4.jpg?raw=true)
 ***
 
 # Design Explanation
