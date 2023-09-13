@@ -1,7 +1,6 @@
 <h1> Endpoint Design </h1>
 <h2> Recipe Endpoints </h2>
-<br/>
-<h2> PUT: </h2>
+<h3> PUT: </h3>
 <p> Function: editRecipe(Recipe recipe)</p>
 
 <p> Route: PUT /recipe/ {recipe} </p>
@@ -20,7 +19,7 @@
 } <br>
 If we call our endpoint instead as PUT /recipe/nope we would expect to get a 
 404/Not Found and no recipe JSON data. </p>
-<h2> GET: </h2>
+<h3> GET: </h3>
 
 <p> Function: getRecipe(String name) </p>
 
@@ -40,7 +39,7 @@ If we call our endpoint instead as PUT /recipe/nope we would expect to get a
 } <br>
 If we call our endpoint instead as GET /recipe/nope we would expect to get a 
 404/Not Found and no recipe JSON data. </p>
-<h2> POST: </h2>
+<h3> POST: </h3>
 
 <p> Function: createRecipe(Recipe recipe) </p>
 
@@ -60,7 +59,7 @@ If we call our endpoint instead as GET /recipe/nope we would expect to get a
 } <br>
 If we call our endpoint instead as POST /recipe/nope we would expect to get a 
 404/Not Found and no recipe JSON data. </p>
-<h2> DELETE: </h2>
+<h3> DELETE: </h3>
 
 <p> Function: deleteRecipe(String name) </p>
 
@@ -80,8 +79,7 @@ If we call our endpoint instead as DELETE /recipe/nope we would expect to get a
 <hr/>
 
 <h2> Ingredient Endpoints </h2>
-<br/>
-<h2> PUT: </h2>
+<h3> PUT: </h3>
 <p> Function: updateInventory(Ingredient ingredient, int amount)</p>
 
 <p> Route: PUT /inventory/ {name} </p>
@@ -99,7 +97,7 @@ If we call our endpoint instead as DELETE /recipe/nope we would expect to get a
 } <br>
 If we call our endpoint instead as PUT /inventory/nope we would expect to get a 
 404/Not Found and no ingredient JSON data. </p>
-<h2> GET: </h2>
+<h3> GET: </h3>
 
 <p> Function: getIngredient(String name) </p>
 
@@ -118,7 +116,7 @@ If we call our endpoint instead as PUT /inventory/nope we would expect to get a
 } <br>
 If we call our endpoint instead as GET /inventory/nope we would expect to get a 
 404/Not Found and no ingredient JSON data. </p>
-<h2> POST: </h2>
+<h3> POST: </h3>
 
 <p> Function: addIngredient(String name) </p>
 
@@ -137,7 +135,7 @@ If we call our endpoint instead as GET /inventory/nope we would expect to get a
 } <br>
 If we call our endpoint instead as POST /inventory/nope we would expect to get a 
 404/Not Found and no ingredient JSON data. </p>
-<h2> DELETE: </h2>
+<h3> DELETE: </h3>
 
 <p> Function: removeIngredient(String name) </p>
 
