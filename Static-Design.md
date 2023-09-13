@@ -23,4 +23,4 @@ The Inventory class was changed by the removal of the milk, coffee, chocolate, a
 
 ***
 
-![](https://github.ncsu.edu/engr-csc326-spring2022/csc326-OBPI-214-19/blob/main/images/M2_Individual_Static.png?raw=true)
+![](https://github.com/aprak5/CoffeeMaker/blob/main/images/M2_Individual_Static.png?raw=true)
